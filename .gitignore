@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+catboost_info/
+.streamlit/
+
+# Local model and generated outputs
+model.pkl
+prediction result.csv
+features.csv
+output files/
